@@ -2,7 +2,7 @@ import { useState } from "react";
 
 const CardFree = () => {
     return (
-        <div className="invert bg-white shadow-2xl min-h-[1500px] max-w-[24%] rounded-2xl p-10">
+        <div className="invert bg-white shadow-2xl md:min-h-[1500px] md:max-w-[24%] rounded-2xl p-10">
             <div>
                 <h2 className="font-bold">MB SILVER</h2>
             </div>

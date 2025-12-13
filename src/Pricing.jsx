@@ -8,16 +8,16 @@ function Pricing() {
 
   return (
     <>
-      <div className='App'>
+      <div className='PricingPage overflow-x-hidden'>
         <Navbar />
 
-        <div className='ImgContainer1 mt-20'>
+        <div className='ImgContainer1 md:mt-20 mt-20 '>
           <div className='description '>
-            <img className='max-h-[315px]' src="https://magicbolt.in/wp-content/uploads/2024/09/bg-gradient-light1.png" alt="" />
-            <h1 className='absolute top-6/12 left-1/2 -translate-x-1/2 -translate-y-1/2 text-center
-       text-[#1354BC] text-5xl font-bold w-full'>Power Up Your Business with the Right Plan</h1>
-            <h2 className='absolute top-7/12 left-1/2 -translate-x-1/2 -translate-y-1/2 text-center 
-       text-[#ED693C] text-2xl font-bold w-full'>From startups to enterprises — flexible pricing that scales with you.</h2>
+            <img className='max-h-[315px] w-full' src="https://magicbolt.in/wp-content/uploads/2024/09/bg-gradient-light1.png" alt="" />
+            <h1 className='absolute md:top-6/12 top-3/12 left-1/2 -translate-x-1/2 -translate-y-1/2 text-center
+       text-[#1354BC] md:text-5xl text-xl font-bold w-full'>Power Up Your Business with the Right Plan</h1>
+            <h2 className='absolute md:top-7/12 top-4/12 left-1/2 -translate-x-1/2 -translate-y-1/2 text-center 
+       text-[#ED693C] md:text-2xl text-xs font-bold w-full'>From startups to enterprises — flexible pricing that scales with you.</h2>
           </div>
 
           <div className='flex justify-center mt-10'>
@@ -28,7 +28,7 @@ function Pricing() {
 
             <div className='Heading2 text-4xl font-semibold flex justify-center mt-14 text-[#1354BC]'>Everything You Get with MagicBolt.AI Platform</div>
 
-            <div className='h-[2.7px] w-5xl flex justify-center items-center mt-5 bg-[#ED693C] '></div>
+            <div className='h-[2.7px] md:w-5xl w-xs flex justify-center items-center mt-5 bg-[#ED693C] '></div>
 
             <div className='Table m-10'>
               <table className=''>
@@ -221,7 +221,7 @@ function Pricing() {
 
         <span className='ScrollButton h-11 w-11 fixed bottom-10 right-10 bg-white text-[#ED693C] flex justify-center items-center
        rounded-lg cursor-pointer hover:bg-[#ED693C] hover:text-white border transition-colors duration-300'>
-            <a href="#top">top</a> 
+          <a href="#top">top</a>
         </span>
 
         <footer className='w-full h-16 bg-[#1354BC] text-white flex justify-center items-center'>

@@ -6,7 +6,7 @@ import CardPaidYearly3 from "./CardPaidYearly3.jsx";
 
 const CardsYearly = () => {
     return (
-        <div className="flex justify-center mt-10 mb-10">
+        <div className="flex flex-col md:flex-row justify-center mt-10 mb-10">
             <CardFree/>
             <CardPaidYearly1/>
             <CardPaidYearly2/>  
